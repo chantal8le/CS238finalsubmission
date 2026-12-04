@@ -1,0 +1,30 @@
+parameter,setting,ret_opt,best_baseline,gain,gain_guideline,changes,mean_med,responds_pct,climate_cost,policy_shift_pct
+baseline,defaults,-87.2897,calendar (tuned),0.4455,1.0722,11.7199,1.7330,0.0000,0.4681,0.0000
+Medication: improve OR,2.5 (GOAL low),-92.5273,calendar (tuned),-0.0169,0.5671,4.9236,1.8963,19.8257,0.4789,0.2137
+Medication: improve OR,6 (GOAL high),-83.1718,calendar (tuned),1.0010,1.6941,14.9079,1.6623,0.0000,0.4319,0.0000
+Medication: worsen OR,1.2,-89.1604,calendar (tuned),1.5447,1.7279,11.1899,1.7381,0.0000,0.4906,0.0000
+Medication: worsen OR,2.2,-84.4543,calendar (tuned),0.0015,1.2861,1.6832,1.9783,0.4357,0.4146,0.1425
+Dose-response shape,plateau (high = +0.5 step),-96.8796,calendar (tuned),0.3840,0.6847,4.1857,1.6766,4.1394,0.4964,1.0684
+Exposure OR on control (smoke + pollen),weak,-85.6691,calendar (tuned),0.5715,1.2255,12.2741,1.7076,0.0000,0.2343,0.0000
+Exposure OR on control (smoke + pollen),strong,-89.5126,calendar (tuned),0.3168,0.9056,10.8901,1.7655,0.0000,0.9236,0.0000
+Exposure OR on attacks,weak,-87.2187,calendar (tuned),0.4481,1.0720,11.7199,1.7330,0.0000,0.4490,0.0000
+Exposure OR on attacks,strong,-87.3824,calendar (tuned),0.4421,1.0725,11.7199,1.7330,0.0000,0.4890,0.0000
+Exposure-sensitive patient,all exposure log-ORs x2,-89.6248,calendar (tuned),0.3174,0.9102,10.8825,1.7654,0.0000,0.9570,0.0000
+Medication x exposure interaction,attenuation 0.5,-86.4180,calendar (tuned),0.2969,1.0195,12.1118,1.7320,6.9717,0.2737,0.9972
+Attack rate (EXAC_SCALE),x0.5 (0.045),-86.7604,calendar (tuned),0.4627,1.0735,11.7273,1.7329,0.0000,0.4472,0.0000
+Attack rate (EXAC_SCALE),x2 (0.18),-88.3463,calendar (tuned),0.4068,1.0697,11.6965,1.7344,0.0000,0.5092,0.0000
+Dirichlet prior alpha,0.5,-86.7049,calendar (tuned),0.4220,1.2397,11.1162,1.7279,0.0000,0.4923,0.0000
+Dirichlet prior alpha,2,-87.8438,calendar (tuned),0.5269,0.9403,12.7380,1.7382,0.0000,0.4359,0.0000
+Utilities by control,CI lower ends (.84/.75/.63),-109.8325,calendar (tuned),0.0167,1.2581,1.7101,1.9796,0.0000,0.5823,0.0000
+Utilities by control,CI upper ends (.90/.88/.80),-66.7851,calendar (tuned),1.1759,1.3793,11.4616,1.7242,0.0000,0.3662,0.0000
+Attack duration,1 week,-86.7601,calendar (tuned),0.4627,1.0735,11.7273,1.7329,0.0000,0.4470,0.0000
+Attack duration,4 weeks,-88.3489,calendar (tuned),0.4067,1.0697,11.6965,1.7344,0.0000,0.5103,0.0000
+Hospitalized share of attacks,2%,-87.2426,calendar (tuned),0.4470,1.0723,11.7199,1.7330,0.0000,0.4662,0.0000
+Hospitalized share of attacks,15%,-87.4467,calendar (tuned),0.4403,1.0718,11.6705,1.7339,0.0000,0.4744,0.0000
+Side-effect disutility,none (x0),-84.1053,calendar (tuned),0.0282,0.8457,2.2267,1.9670,0.8715,0.4379,0.2849
+Side-effect disutility,x3,-93.2684,calendar (tuned),1.5360,1.9154,11.4856,1.7173,0.2179,0.4968,0.0000
+Drug prices,generic FP/salmeterol,-77.8924,fixed high,0.0068,1.1330,1.3502,1.9933,0.0000,0.4351,0.0000
+Drug prices,brand Advair,-84.7759,fixed high,0.0245,0.9723,1.7987,1.9831,0.0000,0.4364,0.0000
+Willingness to pay,$50k / QALY,-99.5955,calendar (tuned),1.9837,2.3264,11.1074,1.7095,0.4357,0.5092,0.0712
+Willingness to pay,$150k / QALY,-83.0029,calendar (tuned),0.0292,0.8391,2.2570,1.9660,0.8715,0.4378,0.0000
+Dose-change cost,$110 (clinic visit per change),-88.2178,fixed high,0.0000,0.6287,1.0000,2.0000,0.4357,0.4346,0.1425

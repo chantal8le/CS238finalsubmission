@@ -1,0 +1,4 @@
+alpha,ret_opt,attacks_opt,changes_opt,med_opt,well_opt,poorly_opt,exposure_response,ret_guideline,ret_fixed high,ret_seasonal,ret_maintain medium,ret_calendar (tuned),best_baseline,gain,gain_guideline
+0.50000,-86.70486,0.45605,11.11624,1.72786,13.91356,13.57750,0.00000,-87.94459,-87.22287,-93.00575,-97.70172,-87.12681,calendar (tuned),0.42196,1.23973
+1.00000,-87.28973,0.46579,11.71994,1.73300,13.65900,14.18555,0.00000,-88.36193,-87.81634,-93.17150,-97.49742,-87.73518,calendar (tuned),0.44545,1.07220
+2.00000,-87.84378,0.47679,12.73805,1.73817,13.60178,14.87169,0.00000,-88.78403,-88.44056,-93.21545,-97.06366,-88.37068,calendar (tuned),0.52690,0.94026
