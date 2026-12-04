@@ -6,8 +6,8 @@ given their current asthma control and their environmental exposure (wildfire sm
 pollen in Eugene, OR). We solve it exactly with backward induction and compare the optimal
 policy with guideline-style baselines under historical, recent, and projected future exposure.
 
-- **Environment model** (Eva): `env/`
-- **Clinical model, reward, MDP, solver** (Chantal): `src/`
+- **Environment model**: `env/`
+- **Clinical model, reward, MDP, solver**: `src/`
 
 `MODEL_DESCRIPTION.md` describes the full model: every equation, where each number comes from,
 the baselines, the analyses and their results, and the limitations.
